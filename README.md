@@ -1,4 +1,5 @@
 # 🔎 AI Website Summarizer
+### (Part of AI Engineering Module, Scaler - Class 1)
 
 An AI-powered web application that summarizes the contents of any public website using **Groq's Llama 3.3 70B** model.
 
